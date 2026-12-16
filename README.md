@@ -92,7 +92,7 @@ OmniRuntime架构图如下:
 | **离线批处理特性** | [Gluten](https://gitcode.com/openeuler/Gluten) | 基于Gluten为 Spark 引擎引入高性能的 Native Backend 支持。 |
 | **离线批处理特性** | [OmniAdaptor](https://gitcode.com/openeuler/OmniAdaptor) | Spark 与 OmniOperator、Flink与OmniStream之间的桥梁组件，作为胶水层承接两者的运行时协作。 |
 | **实时流处理在线加速特性** | [OmniStream Native化](https://gitcode.com/openeuler/OmniStream) | 采用C++结合向量化指令实现流式算子，以列式内存数据格式OmniVec进行内存计算，充分利用向量化指令加速，提升SQL计算性能。 |
-| **实时流处理在线加速特性** | [OmniStateStore 状态优化](https://gitcode.com/openeuler/OmniStateStore) | 互联网搜推大数据场景会产生的超大状态十几~几十TB的数据，Flink原生的后端状态存储采用RocksDB，在处理超大状态时有读写性能较差和CPU占用较高等瓶颈点，进而影响到Flink的作业处理时长。BoostStateStore作为高性能的状态存储加速组件，使用内存和NvmeSSD磁盘来构建状态存储访问加速层，并且通过优化LSM-Tree的compaction流程来降低CPU抖动对Flink作业执行的影响。 |
+| **实时流处理在线加速特性** | [OmniStateStore 状态优化](https://gitcode.com/openeuler/OmniStateStore) | 互联网搜推大数据场景会产生的超大状态十几~几十TB的数据，Flink原生的后端状态存储采用RocksDB，在处理超大状态时有读写性能较差和CPU占用较高等瓶颈点，进而影响到Flink的作业处理时长。OmniStateStore作为高性能的状态存储加速组件，使用内存和NvmeSSD磁盘来构建状态存储访问加速层，并且通过优化LSM-Tree的compaction流程来降低CPU抖动对Flink作业执行的影响。 |
 
 # 关于社区<a name="ZH-CN_TOPIC_0000002535416581"></a>
 
